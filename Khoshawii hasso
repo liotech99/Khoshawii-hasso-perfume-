@@ -1,0 +1,226 @@
+ng a GitHub repository and previewing
+
+New chat
+Spaces
+Preview
+khoshawiih-ship-it
+Copilot Chat
+Creating a GitHub repository and previewing
+You said: Teach me how to use GitHub, starting
+Teach me how to use GitHub, starting from the basics. Please guide me step by step, explaining each concept clearly and giving me one task at a time so I can learn and practice as I go.
+Copilot said: Absolutely! Learning GitHub step by step is
+Absolutely! Learning GitHub step by step is a great way to build your skills. I’ll explain each concept, give you clear instructions, and provide a small task for you to practice before moving on.
+
+Step 1: What is GitHub?
+GitHub is a platform for hosting and collaborating on code using a system called Git. Git tracks changes to files over time, while GitHub makes it easy to share your code, work with others, and manage projects online.
+
+Key Concepts:
+Repository (repo): A project folder on GitHub that contains your code, files, and change history.
+Commit: A snapshot of your files at a point in time.
+Branch: A parallel version of your project to test changes safely.
+Clone: Downloading a copy of a repository to your computer.
+Push/Pull: Sending changes to GitHub (push) or getting updates from GitHub (pull).
+Task 1: Set Up a GitHub Account
+Go to github.com.
+Click on "Sign up" and follow the instructions to create your free account.
+Choose a username, enter your email, and set a password.
+Verify your email address.
+Let me know when you have completed this step, or if you have any questions! Once you’re ready, I’ll show you how to create your first repository.
+
+You said: <!DOCTYPE html> <html lang="ku"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>بەرهەمی
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بەرهەمی فرۆشتن</title>
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", Arial, sans-serif;
+        background: linear-gradient(135deg, #FFEB3B, #FFCDD2);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+    .container {
+        max-width: 1200px;
+        width: 95%;
+        background: #fff;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    .logo {
+        width: 120px;
+        margin-bottom: 15px;
+    }
+    h1 {
+        color: #333;
+        margin-bottom: 10px;
+        font-size: 28px;
+    }
+    p {
+        color: #555;
+        margin-bottom: 30px;
+    }
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+    .product-box {
+        background: #f9f9f9;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        transition: 0.3s;
+    }
+    .product-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .product-box img {
+        max-width: 150px;
+        display: none;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+    input[type="number"], input[type="text"], input[type="file"] {
+        width: 90%;
+        padding: 10px;
+        margin: 8px 0;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+    label {
+        font-weight: bold;
+        display: block;
+        margin-top: 10px;
+    }
+    .totalPrice {
+        font-weight: bold;
+        color: #333;
+        font-size: 16px;
+    }
+    #whatsappBtn {
+        margin-top: 30px;
+        padding: 15px 25px;
+        background: linear-gradient(45deg, #4CAF50, #66BB6A);
+        color: white;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    #whatsappBtn:hover {
+        background: linear-gradient(45deg, #388E3C, #4CAF50);
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <img src="https://cdn-icons-png.flaticon.com/512/836/836044.png" alt="Perfume Logo" class="logo">
+    <h1>بەخێربێن بۆ ماڵپەری بەرهەمەکان</h1>
+    <p>هەموو جۆرە بەرهەم بە گونجاوترین نرخ بەردەستە</p>
+
+    <div class="products">
+        <!-- Product 1 -->
+        <div class="product-box">
+            <h2>بەرهەمی 1</h2>
+            <input type="file" class="productImage" accept="image/*">
+            <img class="preview" alt="بەرهەم">
+            <input type="text" class="productName" placeholder="ناوی بەرهەم">
+            <input type="number" class="priceValue" placeholder="نرخ" min="0">
+            <label>دانە:</label>
+            <input type="number" class="quantity" value="1" min="1">
+            <p><strong>کۆی نرخ:</strong> $<span class="totalPrice">0.00</span></p>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-box">
+            <h2>بەرهەمی 2</h2>
+            <input type="file" class="productImage" accept="image/*">
+            <img class="preview" alt="بەرهەم">
+            <input type="text" class="productName" placeholder="ناوی بەرهەم">
+            <input type="number" class="priceValue" placeholder="نرخ" min="0">
+            <label>دانە:</label>
+            <input type="number" class="quantity" value="1" min="1">
+            <p><strong>کۆی نرخ:</strong> $<span class="totalPrice">0.00</span></p>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-box">
+            <h2>بەرهەمی 3</h2>
+            <input type="file" class="productImage" accept="image/*">
+            <img class="preview" alt="بەرهەم">
+            <input type="text" class="productName" placeholder="ناوی بەرهەم">
+            <input type="number" class="priceValue" placeholder="نرخ" min="0">
+            <label>دانە:</label>
+            <input type="number" class="quantity" value="1" min="1">
+            <p><strong>کۆی نرخ:</strong> $<span class="totalPrice">0.00</span></p>
+        </div>
+    </div>
+
+    <button id="whatsappBtn">ناردن بۆ واتساپ</button>
+</div>
+
+<script>
+    const productBoxes = document.querySelectorAll('.product-box');
+
+    productBoxes.forEach(box => {
+        const priceInput = box.querySelector('.priceValue');
+        const quantityInput = box.querySelector('.quantity');
+        const totalPriceElement = box.querySelector('.totalPrice');
+        const imageInput = box.querySelector('.productImage');
+        const previewImg = box.querySelector('.preview');
+
+        function updateTotal() {
+            const price = parseFloat(priceInput.value) || 0;
+            const quantity = parseInt(quantityInput.value) || 1;
+            totalPriceElement.textContent = (price * quantity).toFixed(2);
+        }
+
+        priceInput.addEventListener('input', updateTotal);
+        quantityInput.addEventListener('input', updateTotal);
+
+        imageInput.addEventListener('change', function(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    previewImg.src = e.target.result;
+                    previewImg.style.display = 'block';
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+    });
+
+    document.getElementById('whatsappBtn').onclick = function() {
+        let message = "سلاو\nبێزەحمەت ئەم بۆنەم دەوێت:\n";
+
+        productBoxes.forEach((box, index) => {
+            const name = box.querySelector('.productName').value || `بەرهەمی ${index+1}`;
+            const totalPrice = box.querySelector('.totalPrice').textContent;
+            const quantity = box.querySelector('.quantity').value;
+            const previewImg = box.querySelector('.preview');
+
+            if (name.trim() !== "" && parseFloat(totalPrice) > 0) {
+                message += `\n${index+1}- ناو: ${name}\nنرخ: $${totalPrice}\nدانە: ${quantity}\n`;
+                if (previewImg.src && previewImg.style.display === 'block') {
+                    message += `وێنە: ${previewImg.src}\n`;
+                }
+            }
+        });
+
+        const whatsappUrl = `https://api.whatsapp.com/send?phone=+9647505333933&text=${encodeURIComponent(message)}`;
+        window.open(whatsappUrl, '_blank');
+    };
+</script>
+</body>
+</html>
